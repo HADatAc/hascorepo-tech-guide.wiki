@@ -1,1 +1,1 @@
-Welcome to the hascorepo-tech-guide wiki!
+Welcome to the HASCO/Repo Technical Guide wiki!
