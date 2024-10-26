@@ -2,26 +2,28 @@
 
 ### RETRIEVAL GENERIC
 
-GET     /hascoapi/api/uri/:uri                              org.hascoapi.console.controllers.restapi.URIPage.getUri(uri: String)
-GET     /hascoapi/api/urigen/:elementtype                   org.hascoapi.console.controllers.restapi.URIPage.uriGen(elementtype: String)
-GET     /hascoapi/api/usage/:uri                            org.hascoapi.console.controllers.restapi.SIRElementAPI.usage(uri: String)
-GET     /hascoapi/api/derivation/:uri                       org.hascoapi.console.controllers.restapi.SIRElementAPI.derivation(uri: String)
-GET     /hascoapi/api/hascotype/:uri                        org.hascoapi.console.controllers.restapi.SIRElementAPI.hascoType(uri: String)
-GET     /hascoapi/api/children/:superuri                    org.hascoapi.console.controllers.restapi.HAScOClassAPI.getChildren(superuri: String)
-GET     /hascoapi/api/:elementType/elements/:pageSize/:offset                                       org.hascoapi.console.controllers.restapi.SIRElementAPI.getElementsWithPage(elementType: String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/:elementType/elements/total                                                   org.hascoapi.console.controllers.restapi.SIRElementAPI.getTotalElements(elementType: String)
-GET     /hascoapi/api/:elementType/keywordlanguage/:keyword/:language/:pageSize/:offset             org.hascoapi.console.controllers.restapi.SIRElementAPI.getElementsByKeywordAndLanguageWithPage(elementType: String, keyword : String, language : String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/:elementType/keywordlanguage/total/:keyword/:language                         org.hascoapi.console.controllers.restapi.SIRElementAPI.getTotalElementsByKeywordAndLanguage(elementType : String, keyword : String, language : String)
-GET     /hascoapi/api/:elementType/keyword/:keyword/:pageSize/:offset                               org.hascoapi.console.controllers.restapi.SIRElementAPI.getElementsByKeywordWithPage(elementType: String, keyword : String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/:elementType/keyword/total/:keyword                                           org.hascoapi.console.controllers.restapi.SIRElementAPI.getTotalElementsByKeyword(elementType : String, keyword : String)
-GET     /hascoapi/api/:elementType/manageremail/:managerEmail/:pageSize/:offset                     org.hascoapi.console.controllers.restapi.SIRElementAPI.getElementsByManagerEmail(elementType: String, managerEmail : String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/:elementType/manageremail/total/:managerEmail                                 org.hascoapi.console.controllers.restapi.SIRElementAPI.getTotalElementsByManagerEmail(elementType : String, managerEmail : String)
-GET     /hascoapi/api/:elementtype/manageremailbystudy/:studyuri/:manageremail/:pageSize/:offset    org.hascoapi.console.controllers.restapi.StudyAPI.getElementsByManagerEmailByStudy(studyuri : String, elementtype: String, manageremail : String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/:elementtype/manageremailbystudy/total/:studyuri/:manageremail                org.hascoapi.console.controllers.restapi.StudyAPI.getTotalElementsByManagerEmailByStudy(studyuri : String, elementtype : String, manageremail : String)
-GET     /hascoapi/api/:elementtype/manageremailbysoc/:socuri/:manageremail/:pageSize/:offset        org.hascoapi.console.controllers.restapi.StudyObjectCollectionAPI.getElementsByManagerEmailBySOC(socuri : String, elementtype: String, manageremail : String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/:elementtype/manageremailbysoc/total/:socuri/:manageremail                    org.hascoapi.console.controllers.restapi.StudyObjectCollectionAPI.getTotalElementsByManagerEmailBySOC(socuri : String, elementtype : String, manageremail : String)
-GET     /hascoapi/api/:elementtype/manageremailbycontainer/:containeruri/:manageremail/:pageSize/:offset        org.hascoapi.console.controllers.restapi.ContainerAPI.getElementsByManagerEmailByContainer(containeruri : String, elementtype: String, manageremail : String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/:elementtype/manageremailbycontainer/total/:containeruri/:manageremail                    org.hascoapi.console.controllers.restapi.ContainerAPI.getTotalElementsByManagerEmailByContainer(containeruri : String, elementtype : String, manageremail : String)
+| Type | Method |
+|------|--------|. 
+| GET  |   /hascoapi/api/uri/:uri |   
+| GET  |   /hascoapi/api/urigen/:elementtype |  
+| GET  |   /hascoapi/api/usage/:uri |   
+| GET  |   /hascoapi/api/derivation/:uri |     
+| GET  |   /hascoapi/api/hascotype/:uri     |  
+| GET  |   /hascoapi/api/children/:superuri  |  
+| GET  |   /hascoapi/api/:elementType/elements/:pageSize/:offset |                                       
+| GET  |   /hascoapi/api/:elementType/elements/total                |                                      
+| GET  |   /hascoapi/api/:elementType/keywordlanguage/:keyword/:language/:pageSize/:offset |               
+| GET  |   /hascoapi/api/:elementType/keywordlanguage/total/:keyword/:language                 |           
+| GET  |   /hascoapi/api/:elementType/keyword/:keyword/:pageSize/:offset                   |               
+| GET  |   /hascoapi/api/:elementType/keyword/total/:keyword                               |               
+| GET  |   /hascoapi/api/:elementType/manageremail/:managerEmail/:pageSize/:offset          |              
+| GET  |   /hascoapi/api/:elementType/manageremail/total/:managerEmail                      |              
+| GET  |   /hascoapi/api/:elementtype/manageremailbystudy/:studyuri/:manageremail/:pageSize/:offset |      
+| GET  |   /hascoapi/api/:elementtype/manageremailbystudy/total/:studyuri/:manageremail        |           
+| GET  |   /hascoapi/api/:elementtype/manageremailbysoc/:socuri/:manageremail/:pageSize/:offset    |       
+| GET  |   /hascoapi/api/:elementtype/manageremailbysoc/total/:socuri/:manageremail    |                   
+| GET  |   /hascoapi/api/:elementtype/manageremailbycontainer/:containeruri/:manageremail/:pageSize/:offset |          
+| GET  |   /hascoapi/api/:elementtype/manageremailbycontainer/total/:containeruri/:manageremail  |                     
 
 ### RETRIEVAL REVERSE
 GET     /hascoapi/api/place/contains/place/:uri/:pageSize/:offset                         org.hascoapi.console.controllers.restapi.PlaceAPI.findContainsPlace(uri: String, pageSize : Integer, offset : Integer)
