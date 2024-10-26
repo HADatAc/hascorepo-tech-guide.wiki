@@ -154,6 +154,8 @@ GET     /hascoapi/test/unit/delete                          org.hascoapi.console
 
 ### DOCUMENTATION METHODS
 
+| Type | Method |
+|-----|-----|
 | GET |      /hascoapi/documentation/elementsmethodlist  |  
 | GET |     /hascoapi/documentation/createinstrumentexample  |  
 | GET |     /hascoapi/documentation/deleteinstrumentexample    |     
