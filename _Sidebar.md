@@ -2,7 +2,7 @@
 
 1. [What is HASCO?](What-is-HASCO)
 2. [What is the HASCO/Repo?](What-is-the-HASCO-Repo)
-3. [What are HASCO's Key Elements?](What-are-HASCOs-Key-Elements)
+3. [What are HASCO's Key Elements?](What-are-HASCOs-Key-Elements)  
    3.1. [Ontologies (Namespaces)](https://github.com/HADatAc/hascorepo-tech-guide/wiki/Ontologies)  
    3.2. [Metadata Templates](https://github.com/HADatAc/hascorepo-tech-guide/wiki/Metadata-Templates)  
    3.3. [Instruments](https://github.com/HADatAc/hascorepo-tech-guide/wiki/Instruments)  
