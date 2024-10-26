@@ -1,9 +1,9 @@
 # 4. Understanding the HASCO/API
 
-### RETRIEVAL GENERIC
+### Parameter
 
-Parameter: 
 * uri - URI of the element affected by the method
+* <typeSpecificUri> - 
 * elementtype - it is one of the following: 
   * agent  
   * annotation  
@@ -50,6 +50,8 @@ Parameter:
   * subcontainer  
   * unit  
   * virtualcolumn  
+
+### RETRIEVAL GENERIC
 
 
 | Type | Method |  
