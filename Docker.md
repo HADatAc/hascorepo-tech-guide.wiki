@@ -1,3 +1,3 @@
-# 6. Docker
+# 7. Docker
 
 [Back](https://github.com/HADatAc/hascorepo-tech-guide/wiki)
