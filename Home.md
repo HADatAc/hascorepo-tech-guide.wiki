@@ -12,16 +12,18 @@ The following sections provide more insight about what is the HASCO/Repo reposit
 
 4. [Understanding the HASCO/API](Understanding-the-HASCO-API)
 
-5. [Git and GitHub](Git-and-GitHub)
+5. [Writing Metadata Templates](Writing-Metadata-Templates)
 
-6. [Docker](Docker)
+6. [Git and GitHub](Git-and-GitHub)
 
-7. [Code Organization](Code-Organization)
+7. [Docker](Docker)
 
-8. [Testing](Testing)
+8. [Code Organization](Code-Organization)
 
-9. [System Security](System-Security)
+9. [Testing](Testing)
 
-10. [Data Privacy](Data-Privacy)
+10. [System Security](System-Security)
+
+11. [Data Privacy](Data-Privacy)
 
 (this website is under development)
