@@ -1,6 +1,6 @@
 # 4. Understanding the HASCO/API
 
-# RETRIEVAL GENERIC
+### RETRIEVAL GENERIC
 
 GET     /hascoapi/api/uri/:uri                              org.hascoapi.console.controllers.restapi.URIPage.getUri(uri: String)
 GET     /hascoapi/api/urigen/:elementtype                   org.hascoapi.console.controllers.restapi.URIPage.uriGen(elementtype: String)
@@ -23,7 +23,7 @@ GET     /hascoapi/api/:elementtype/manageremailbysoc/total/:socuri/:manageremail
 GET     /hascoapi/api/:elementtype/manageremailbycontainer/:containeruri/:manageremail/:pageSize/:offset        org.hascoapi.console.controllers.restapi.ContainerAPI.getElementsByManagerEmailByContainer(containeruri : String, elementtype: String, manageremail : String, pageSize : Integer, offset : Integer)
 GET     /hascoapi/api/:elementtype/manageremailbycontainer/total/:containeruri/:manageremail                    org.hascoapi.console.controllers.restapi.ContainerAPI.getTotalElementsByManagerEmailByContainer(containeruri : String, elementtype : String, manageremail : String)
 
-# RETRIEVAL REVERSE
+### RETRIEVAL REVERSE
 GET     /hascoapi/api/place/contains/place/:uri/:pageSize/:offset                         org.hascoapi.console.controllers.restapi.PlaceAPI.findContainsPlace(uri: String, pageSize : Integer, offset : Integer)
 GET     /hascoapi/api/place/contains/place/total/:uri                                     org.hascoapi.console.controllers.restapi.PlaceAPI.findTotalContainsPlace(uri: String)
 GET     /hascoapi/api/place/contains/postaladdress/:placeuri/:pageSize/:offset            org.hascoapi.console.controllers.restapi.PostalAddressAPI.findContainsPostalAddress(placeuri: String, pageSize : Integer, offset : Integer)
@@ -42,14 +42,14 @@ GET     /hascoapi/api/study/virtualcolumns/:uri                                 
 GET     /hascoapi/api/study/virtualcolumns/total/:uri                                     org.hascoapi.console.controllers.restapi.StudyAPI.findTotalVCs(uri: String)
 GET     /hascoapi/api/study/studyobjects/total/:uri                                       org.hascoapi.console.controllers.restapi.StudyAPI.findTotalSOs(uri: String)
 
-# MANAGEMENT GENERIC 
+### MANAGEMENT GENERIC 
 
 POST    /hascoapi/api/:elementType/create/:json             org.hascoapi.console.controllers.restapi.SIRElementAPI.createElement(elementType: String, json: String)
 GET     /hascoapi/api/:elementType/create/:json             org.hascoapi.console.controllers.restapi.SIRElementAPI.createElement(elementType: String, json: String)
 POST    /hascoapi/api/:elementType/delete/:uri              org.hascoapi.console.controllers.restapi.SIRElementAPI.deleteElement(elementType: String, uri: String)
 GET     /hascoapi/api/:elementType/delete/:uri              org.hascoapi.console.controllers.restapi.SIRElementAPI.deleteElement(elementType: String, uri: String)
 
-# RETRIEVAL REPO
+### RETRIEVAL REPO
 
 GET     /hascoapi/api/repo                                  org.hascoapi.console.controllers.restapi.RepoPage.getRepository()
 GET     /hascoapi/api/repo/label/:label                     org.hascoapi.console.controllers.restapi.RepoPage.updateLabel(label : String)
@@ -69,7 +69,7 @@ GET     /hascoapi/api/repo/table/subcontainerpositions      org.hascoapi.console
 GET     /hascoapi/api/repo/ont/load                         org.hascoapi.console.controllers.restapi.RepoPage.loadOntologies()
 GET     /hascoapi/api/repo/ont/delete                       org.hascoapi.console.controllers.restapi.RepoPage.deleteOntologies()
 
-# RENDERING/TRANSLATION METHODS
+### RENDERING/TRANSLATION METHODS
 
 GET     /hascoapi/api/instrument/totext/plain/:uri          org.hascoapi.console.controllers.restapi.InstrumentAPI.toTextPlain(uri: String)
 GET     /hascoapi/api/instrument/totext/html/:uri           org.hascoapi.console.controllers.restapi.InstrumentAPI.toTextHTML(uri: String)
@@ -77,7 +77,7 @@ GET     /hascoapi/api/instrument/totext/pdf/:uri            org.hascoapi.console
 GET     /hascoapi/api/instrument/tordf/:uri                 org.hascoapi.console.controllers.restapi.InstrumentAPI.toRDF(uri: String)
 GET     /hascoapi/api/instrument/tofhir/:uri                org.hascoapi.console.controllers.restapi.InstrumentAPI.toFHIR(uri: String)
 
-# CONCEPT-SPECIFIC METHODS
+### CONCEPT-SPECIFIC METHODS
 
 POST    /hascoapi/api/slots/container/create/:containerUri/:totSlots  org.hascoapi.console.controllers.restapi.ContainerSlotAPI.createContainerSlots(containerUri: String, totSlots : String)
 GET     /hascoapi/api/slots/container/create/:containerUri/:totSlots  org.hascoapi.console.controllers.restapi.ContainerSlotAPI.createContainerSlots(containerUri: String, totSlots : String)
@@ -110,14 +110,14 @@ GET     /hascoapi/api/stream/total/:state/:email/:deploymentUri                 
 GET     /hascoapi/api/platforminstance/byplatform/:platformUri/:pageSize/:offset  org.hascoapi.console.controllers.restapi.VSTOIInstanceAPI.findPlatformInstancesByPlatformWithPage(platformUri: String, pageSize: Integer, offset: Integer)
 GET     /hascoapi/api/platforminstance/byplatform/total/:platformUri              org.hascoapi.console.controllers.restapi.VSTOIInstanceAPI.findTotalPlatformInstancesByPlatform(platformUri: String)
 
-# INGESTION METHODS
+### INGESTION METHODS
 
 POST    /hascoapi/api/ingest/:elementType/:elementUri    org.hascoapi.console.controllers.restapi.IngestionAPI.ingest(elementType: String, elementUri: String, request: play.mvc.Http.Request)
 GET     /hascoapi/api/uningest/:dataFileUri              org.hascoapi.console.controllers.restapi.IngestionAPI.uningestDataFile(dataFileUri: String)
 GET     /hascoapi/api/uningest/mt/:metadataTemplateUri   org.hascoapi.console.controllers.restapi.IngestionAPI.uningestMetadataTemplate(metadataTemplateUri: String)
 GET     /hascoapi/api/ingestion/:dataFileUri/log         org.hascoapi.console.controllers.restapi.IngestionAPI.getLog(dataFileUri : String)
 
-# TESTING METHODS
+### TESTING METHODS
 
 GET     /hascoapi/test/instrument/create                    org.hascoapi.console.controllers.restapi.InstrumentAPI.createInstrumentForTesting()
 GET     /hascoapi/test/instrument/delete                    org.hascoapi.console.controllers.restapi.InstrumentAPI.deleteInstrumentForTesting()
@@ -152,28 +152,26 @@ GET     /hascoapi/test/attribute/delete                     org.hascoapi.console
 GET     /hascoapi/test/unit/create                          org.hascoapi.console.controllers.restapi.UnitAPI.createUnitForTesting()
 GET     /hascoapi/test/unit/delete                          org.hascoapi.console.controllers.restapi.UnitAPI.deleteUnitForTesting()
 
-# DOCUMENTATION METHODS
+### DOCUMENTATION METHODS
 
-GET     /hascoapi/documentation/elementsmethodlist          org.hascoapi.console.controllers.documentation.ElementsMethodList.index()
-GET     /hascoapi/documentation/createinstrumentexample     org.hascoapi.console.controllers.documentation.ElementsMethodList.createInstrumentExample()
-GET     /hascoapi/documentation/deleteinstrumentexample     org.hascoapi.console.controllers.documentation.ElementsMethodList.deleteInstrumentExample()
-GET     /hascoapi/documentation/createdetectorstemexample   org.hascoapi.console.controllers.documentation.ElementsMethodList.createDetectorStemExample()
-GET     /hascoapi/documentation/deletedetectorstemexample   org.hascoapi.console.controllers.documentation.ElementsMethodList.deleteDetectorStemExample()
-GET     /hascoapi/documentation/createdetectorexample       org.hascoapi.console.controllers.documentation.ElementsMethodList.createDetectorExample()
-GET     /hascoapi/documentation/deletedetectorexample       org.hascoapi.console.controllers.documentation.ElementsMethodList.deleteDetectorExample()
-
-GET     /hascoapi/documentation/retrievalmethodlist         org.hascoapi.console.controllers.documentation.RetrievalMethodList.index()
-GET     /hascoapi/documentation/queryuriexample             org.hascoapi.console.controllers.documentation.RetrievalMethodList.queryURIExample()
-GET     /hascoapi/documentation/queryelementsexample        org.hascoapi.console.controllers.documentation.RetrievalMethodList.queryElementsExample()
-GET     /hascoapi/documentation/queryelementsexample/keyword    org.hascoapi.console.controllers.documentation.RetrievalMethodList.queryElementsExampleWithKeyword()
-GET     /hascoapi/documentation/queryelementstotalexample/keyword    org.hascoapi.console.controllers.documentation.RetrievalMethodList.queryElementsTotalExampleWithKeyword()
-GET     /hascoapi/documentation/instrumentrenderingexample  org.hascoapi.console.controllers.documentation.RetrievalMethodList.instrumentRenderingExample()
-
-GET     /hascoapi/documentation/testingmethodlist           org.hascoapi.console.controllers.documentation.TestingMethodList.index()
+| GET |      /hascoapi/documentation/elementsmethodlist  |  
+| GET |     /hascoapi/documentation/createinstrumentexample  |  
+| GET |     /hascoapi/documentation/deleteinstrumentexample    |     
+| GET |     /hascoapi/documentation/createdetectorstemexample    |   
+| GET |     /hascoapi/documentation/deletedetectorstemexample   |    
+| GET |     /hascoapi/documentation/createdetectorexample    |       
+| GET  |    /hascoapi/documentation/deletedetectorexample   |        
+| GET  |    /hascoapi/documentation/retrievalmethodlist  |  
+| GET  |    /hascoapi/documentation/queryuriexample    |             
+| GET  |    /hascoapi/documentation/queryelementsexample    |        
+| GET  |    /hascoapi/documentation/queryelementsexample/keyword   |     
+| GET  |    /hascoapi/documentation/queryelementstotalexample/keyword   |     
+| GET  |    /hascoapi/documentation/instrumentrenderingexample  |    
+| GET   |   /hascoapi/documentation/testingmethodlist  |   
 
 GET     /hascoapi/documentation/repositorymethodlist        org.hascoapi.console.controllers.documentation.RepositoryMethodList.index()
 
-# ONTOLOGIES
+### ONTOLOGIES
 
 GET     /hascoapi/ontologies/maintenance                   org.hascoapi.console.controllers.ontologies.Maintenance.index()
 
