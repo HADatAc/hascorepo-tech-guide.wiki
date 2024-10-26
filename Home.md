@@ -12,8 +12,12 @@ The following sections provide more insight about what is the HASCO/Repo reposit
 
 4. [Understanding the API itself of the HASCO/API]()
 
-5. [Understanding the HASCO/API code]()
+5. [Understanding the HASCO/API code](Understanding-the-HASCO-API-code)
 
-6. [Understanding the HASCO/GUI code]()
+6. [Testing the HASCO/API]()
+
+7. [Understanding the HASCO/GUI code]()
+
+8. [Testing the HASCO/GUI]()
 
 (this website is under development)
