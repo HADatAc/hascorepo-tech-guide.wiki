@@ -2,6 +2,57 @@
 
 ### RETRIEVAL GENERIC
 
+Parameter: 
+* uri - URI of the element affected by the method
+* elementtype - it is one of the following: 
+  * instrument 
+  * instrumentinstance  
+  * detectorinstance   
+  * platforminstance  
+  * subcontainer  
+  * slotelement   
+  * detectorstem  
+  * detector  
+  * containerslot  
+  * codebook  
+  * responseoption  
+  * codebookslot  
+  * annotationstem  
+  * annotation  
+  * semanticvariable  
+  * instrumenttype  
+  * detectorstemtype  
+  * entity  
+  * attribute  
+  * unit  
+  * agent  
+  * ins  
+  * da  
+  * dd  
+  * sdd  
+  * sddattribute  
+  * sddobject  
+  * possiblevalue  
+  * semanticdatadictionary  
+  * dp2  
+  * str  
+  * datafile  
+  * dsg  
+  * study  
+  * studyobjectcollection  
+  * studyobject  
+  * studyrole  
+  * virtualcolumn  
+  * platform  
+  * stream  
+  * deployment  
+  * person  
+  * organization  
+  * place  
+  * postaladdress  
+  * kgr  
+
+
 | Type | Method |  
 |------|--------|  
 | GET  |   /hascoapi/api/uri/:uri |   
