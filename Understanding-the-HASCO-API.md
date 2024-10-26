@@ -29,7 +29,7 @@
 
 | Type | Method |  
 |------|--------|  
-| GET   |   /hascoapi/api/place/contains/place/:uri/:pageSize/:offset |  
+| GET  |    /hascoapi/api/place/contains/place/:uri/:pageSize/:offset |  
 | GET  |    /hascoapi/api/place/contains/place/total/:uri  |                                      
 | GET  |    /hascoapi/api/place/contains/postaladdress/:placeuri/:pageSize/:offset   |            
 | GET  |    /hascoapi/api/place/contains/postaladdress/total/:placeuri         |                  
@@ -49,34 +49,34 @@
 
 ### MANAGEMENT GENERIC 
 
-| Type | Method |  
-|------|--------|  
-|  POST  |    /hascoapi/api/:elementType/create/:json   |             
-|  GET   |    /hascoapi/api/:elementType/create/:json   |             
-|  POST  |    /hascoapi/api/:elementType/delete/:uri  |               
-|  GET   |    /hascoapi/api/:elementType/delete/:uri   |              
+| Type   | Method |  
+|--------|--------|  
+|  POST  |  /hascoapi/api/:elementType/create/:json   |             
+|  GET   |  /hascoapi/api/:elementType/create/:json   |             
+|  POST  |  /hascoapi/api/:elementType/delete/:uri  |               
+|  GET   |  /hascoapi/api/:elementType/delete/:uri   |              
 
 ### RETRIEVAL REPO
 
 | Type | Method |  
 |------|--------|  
-| GET  |    /hascoapi/api/repo        
-| GET   |   /hascoapi/api/repo/label/:label    
-| GET   |   /hascoapi/api/repo/title/:title           
-| GET  |    /hascoapi/api/repo/description/:description   
-| GET  |    /hascoapi/api/repo/namespace/default/:abbreviation/:url    
-| GET  |    /hascoapi/api/repo/namespace/reset     
-| GET  |    /hascoapi/api/repo/namespace/create/:json       
-| GET  |    /hascoapi/api/repo/namespace/delete/:abbreviation   
-| GET  |    /hascoapi/api/repo/namespace/delete            
-| GET  |    /hascoapi/api/repo/table/informants               
-| GET  |    /hascoapi/api/repo/table/languages                 
-| GET  |    /hascoapi/api/repo/table/generationactivities       
-| GET  |    /hascoapi/api/repo/table/namespaces             
-| GET  |    /hascoapi/api/repo/table/instrumentpositions  
-| GET  |    /hascoapi/api/repo/table/subcontainerpositions   
-| GET  |    /hascoapi/api/repo/ont/load                
-| GET  |    /hascoapi/api/repo/ont/delete                   
+| GET  |    /hascoapi/api/repo  |         
+| GET  |    /hascoapi/api/repo/label/:label  |     
+| GET  |    /hascoapi/api/repo/title/:title  |            
+| GET  |    /hascoapi/api/repo/description/:description   |   
+| GET  |    /hascoapi/api/repo/namespace/default/:abbreviation/:url   |    
+| GET  |    /hascoapi/api/repo/namespace/reset  |      
+| GET  |    /hascoapi/api/repo/namespace/create/:json  |        
+| GET  |    /hascoapi/api/repo/namespace/delete/:abbreviation  |    
+| GET  |    /hascoapi/api/repo/namespace/delete  |             
+| GET  |    /hascoapi/api/repo/table/informants  |                
+| GET  |    /hascoapi/api/repo/table/languages  |                  
+| GET  |    /hascoapi/api/repo/table/generationactivities  |        
+| GET  |    /hascoapi/api/repo/table/namespaces  |              
+| GET  |    /hascoapi/api/repo/table/instrumentpositions  |   
+| GET  |    /hascoapi/api/repo/table/subcontainerpositions   |   
+| GET  |    /hascoapi/api/repo/ont/load  |                
+| GET  |    /hascoapi/api/repo/ont/delete   |                   
 
 ### RENDERING/TRANSLATION METHODS
 
@@ -84,7 +84,7 @@
 |------|--------|  
 | GET  |    /hascoapi/api/instrument/totext/plain/:uri  |       
 | GET  |    /hascoapi/api/instrument/totext/html/:uri   |      
-| GET   |   /hascoapi/api/instrument/totext/pdf/:uri |           
+| GET  |    /hascoapi/api/instrument/totext/pdf/:uri |           
 | GET  |    /hascoapi/api/instrument/tordf/:uri  |      
 | GET  |    /hascoapi/api/instrument/tofhir/:uri |              
 
@@ -92,30 +92,30 @@
 
 | Type | Method |  
 |------|--------|  
-| POST |    /hascoapi/api/slots/container/create/:containerUri/:totSlots  
-| GET   |   /hascoapi/api/slots/container/create/:containerUri/:totSlots  
-| POST  |   /hascoapi/api/subcontainer/update/:json                       
-| POST  |   /hascoapi/api/slots/codebook/create/:codebookUri/:totSlots    
-| POST    /hascoapi/api/slots/codebook/delete/:codebookUri              
-GET     /hascoapi/api/slots/container/attach/:elementUri/:containerSlotUri          
-GET     /hascoapi/api/slots/container/detach/:containerSlotUri                      
-GET     /hascoapi/api/slots/codebook/attach/:responseOptionUri/:codebookSlotUri     
-GET     /hascoapi/api/slots/codebook/detach/:codebookSlotUri                                
-GET     /hascoapi/api/slotelements/bycontainer/:containerUri                        
-GET     /hascoapi/api/annotationsbycontainerposition/:containerUri/:positionUri     
-GET     /hascoapi/api/slots/bycodebook/:codebookUri                                 
-GET     /hascoapi/api/studyobjectcollection/bystudy/:studyUri         
-GET     /hascoapi/api/virtualcolumn/bystudy/:studyUri                 
-GET     /hascoapi/api/studyobject/bysoc/:socUri/:pageSize/:offset     
-GET     /hascoapi/api/studyobject/bysoc/total/:socUri                 
-GET     /hascoapi/api/deployment/:state/:email/:pageSize/:offset      
-GET     /hascoapi/api/deployment/total/:state/:email                  
-GET     /hascoapi/api/deploymentbyplatforminstance/:platforminstanceUri/:pageSize/:offset  
-GET     /hascoapi/api/deploymentbyplatforminstance/total/:platforminstanceUri              
-GET     /hascoapi/api/stream/:state/:email/:deploymentUri/:pageSize/:offset       
-GET     /hascoapi/api/stream/total/:state/:email/:deploymentUri                   
-GET     /hascoapi/api/platforminstance/byplatform/:platformUri/:pageSize/:offset  
-GET     /hascoapi/api/platforminstance/byplatform/total/:platformUri              
+| POST |    /hascoapi/api/slots/container/create/:containerUri/:totSlots  |   
+| GET  |    /hascoapi/api/slots/container/create/:containerUri/:totSlots  |   
+| POST |    /hascoapi/api/subcontainer/update/:json  |                        
+| POST |    /hascoapi/api/slots/codebook/create/:codebookUri/:totSlots    |   
+| POST |    /hascoapi/api/slots/codebook/delete/:codebookUri   |              
+| GET  |    /hascoapi/api/slots/container/attach/:elementUri/:containerSlotUri   |          
+| GET  |    /hascoapi/api/slots/container/detach/:containerSlotUri    |                     
+| GET  |    /hascoapi/api/slots/codebook/attach/:responseOptionUri/:codebookSlotUri   |     
+| GET  |    /hascoapi/api/slots/codebook/detach/:codebookSlotUri    |                               
+| GET  |    /hascoapi/api/slotelements/bycontainer/:containerUri   |                        
+| GET  |    /hascoapi/api/annotationsbycontainerposition/:containerUri/:positionUri   |     
+| GET  |    /hascoapi/api/slots/bycodebook/:codebookUri      |                              
+| GET  |    /hascoapi/api/studyobjectcollection/bystudy/:studyUri  |          
+| GET  |    /hascoapi/api/virtualcolumn/bystudy/:studyUri   |                 
+| GET  |    /hascoapi/api/studyobject/bysoc/:socUri/:pageSize/:offset   |     
+| GET  |    /hascoapi/api/studyobject/bysoc/total/:socUri    |                
+| GET  |    /hascoapi/api/deployment/:state/:email/:pageSize/:offset   |      
+| GET  |    /hascoapi/api/deployment/total/:state/:email   |                  
+| GET  |    /hascoapi/api/deploymentbyplatforminstance/:platforminstanceUri/:pageSize/:offset   |  
+| GET  |    /hascoapi/api/deploymentbyplatforminstance/total/:platforminstanceUri   |              
+| GET  |    /hascoapi/api/stream/:state/:email/:deploymentUri/:pageSize/:offset   |       
+| GET  |    /hascoapi/api/stream/total/:state/:email/:deploymentUri    |                  
+| GET  |    /hascoapi/api/platforminstance/byplatform/:platformUri/:pageSize/:offset  |   
+| GET  |    /hascoapi/api/platforminstance/byplatform/total/:platformUri   |              
 
 ### INGESTION METHODS
 
@@ -166,13 +166,13 @@ GET     /hascoapi/api/platforminstance/byplatform/total/:platformUri
 ### DOCUMENTATION METHODS
 
 | Type | Method |
-|-----|-----|
-| GET |      /hascoapi/documentation/elementsmethodlist  |  
-| GET |     /hascoapi/documentation/createinstrumentexample  |  
-| GET |     /hascoapi/documentation/deleteinstrumentexample    |     
-| GET |     /hascoapi/documentation/createdetectorstemexample    |   
-| GET |     /hascoapi/documentation/deletedetectorstemexample   |    
-| GET |     /hascoapi/documentation/createdetectorexample    |       
+|------|--------|
+| GET  |    /hascoapi/documentation/elementsmethodlist  |  
+| GET  |    /hascoapi/documentation/createinstrumentexample  |  
+| GET  |    /hascoapi/documentation/deleteinstrumentexample    |     
+| GET  |    /hascoapi/documentation/createdetectorstemexample    |   
+| GET  |    /hascoapi/documentation/deletedetectorstemexample   |    
+| GET  |    /hascoapi/documentation/createdetectorexample    |       
 | GET  |    /hascoapi/documentation/deletedetectorexample   |        
 | GET  |    /hascoapi/documentation/retrievalmethodlist  |  
 | GET  |    /hascoapi/documentation/queryuriexample    |             
@@ -180,14 +180,14 @@ GET     /hascoapi/api/platforminstance/byplatform/total/:platformUri
 | GET  |    /hascoapi/documentation/queryelementsexample/keyword   |     
 | GET  |    /hascoapi/documentation/queryelementstotalexample/keyword   |     
 | GET  |    /hascoapi/documentation/instrumentrenderingexample  |    
-| GET   |   /hascoapi/documentation/testingmethodlist  |   
-| GET     /hascoapi/documentation/repositorymethodlist      | 
+| GET  |    /hascoapi/documentation/testingmethodlist  |   
+| GET  |    /hascoapi/documentation/repositorymethodlist      | 
 
 ### ONTOLOGIES
 
 | Type | Method |
-|-----|-----|
-|  GET  |    /hascoapi/ontologies/maintenance |  
+|------|--------|
+|  GET |    /hascoapi/ontologies/maintenance |  
                  
 
 [Back](https://github.com/HADatAc/hascorepo-tech-guide/wiki)
