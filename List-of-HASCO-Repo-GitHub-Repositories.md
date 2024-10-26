@@ -2,6 +2,6 @@
 
 All HASCO/Repo's repositories are owned by the HADatAc.org Community. 
 
-* [hascorepo](https://github.com/HADatAc/hascorepo)
+* hascorepo [https://github.com/HADatAc/hascorepo](https://github.com/HADatAc/hascorepo)
 
 [Back](Git-and-GitHub)
