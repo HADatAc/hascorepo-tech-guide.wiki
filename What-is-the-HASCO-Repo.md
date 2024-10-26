@@ -1,9 +1,9 @@
 # 2. What is the HASCO/Repo?
 
-HASCO/Repo is a semantic content repository based on the [Resource Description Framework (RDF)](https://www.w3.org/RDF/) that uses a web application to enable users to access and use its underlying scientific knowledge graph (SKG). The HASCO/Repo’s architecture is composed of a front-end and back-end. 
+**HASCO/Repo** is an open-source semantic content repository based on the [Resource Description Framework (RDF)](https://www.w3.org/RDF/) that uses a web application to enable users to access and use its underlying scientific knowledge graph (SKG). The HASCO/Repo’s architecture is composed of a front-end and back-end. 
 
-* The HASCO/Repo front-end is the **HASCO/GUI**, which is a collection of PHP modules in a Drupal Content Management System
-  * **rep module** is the core module responsible for accessing the HASCO/API
+* The HASCO/Repo front-end is the **HASCO/GUI**, which is a collection of PHP modules in an open-source [Drupal](https://www.drupal.org/) content management system (CMS). 
+  * **rep module** is the core module responsible for accessing the HASCO/API. A Drupal instance that includes the **rep module** is already considered to be a HASCO/GUI. The availability of this module is a requirement for the installation of any other HASCO/GUI module. 
   * **sir module** is the module responsible for managing instruments and instrument's elements
   * **dpl module** is the module responsible for managing platforms and intrument's deployments
   * **std module** is the module responsible for managing studies and study's elements
