@@ -15,9 +15,4 @@
   * a Java component responsible for the ingestion of the content of metadata templates and data files into the SKG, and.  
   * a Java component responsible for implementing the RESTful web services between the HASCO/API and the back-end.  
 
-Back-end components are described in more detail in Section 3.2. Finally, Figure 1 shows the types of content fed into HASCO/Repo used to build the SKG. These types are typical data sources
-like data files and data streams; supporting ontologies providing community-
-curated knowledge (Section 3.3); and scientist-generated metadata templates
-(Section 3.4).
-
 [Back](https://github.com/HADatAc/hascorepo-tech-guide/wiki)
