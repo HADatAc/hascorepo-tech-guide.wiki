@@ -10,22 +10,15 @@ The following sections provide more insight about what is the HASCO/Repo reposit
 
 3. [What are HASCO's Key Elements?](What-are-HASCOs-Key-Elements)
 
-4. [Git and GitHub](Git-and-GitHub)
+4. [Understanding the HASCO/API](Understanding-the-HASCO-API)
 
-5. [Docker](Docker)
+5. [Git and GitHub](Git-and-GitHub)
 
-6. [Code Organization](Code-Organization)
+6. [Docker](Docker)
 
-7. [Testing](Testing)
+7. [Code Organization](Code-Organization)
 
-4. [Understanding the API itself of the HASCO/API]()
+8. [Testing](Testing)
 
-5. [Understanding the HASCO/API code](Understanding-the-HASCO-API-code)
-
-6. [Testing the HASCO/API]()
-
-7. [Understanding the HASCO/GUI code]()
-
-8. [Testing the HASCO/GUI]()
 
 (this website is under development)
