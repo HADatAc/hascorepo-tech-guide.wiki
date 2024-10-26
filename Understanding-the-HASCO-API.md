@@ -5,52 +5,51 @@
 Parameter: 
 * uri - URI of the element affected by the method
 * elementtype - it is one of the following: 
+  * agent  
   * annotation  
   * annotationstem  
   * attribute  
   * codebook    
   * codebookslot  
   * containerslot  
+  * da  
+  * datafile  
+  * dd  
+  * deployment  
   * detector  
   * detectorinstance   
   * detectorstem  
+  * detectorstemtype  
+  * dp2  
+  * dsg  
   * entity  
+  * ins  
   * instrument 
   * instrumentinstance  
-  * platforminstance  
-  * subcontainer  
-  * slotelement   
-  * responseoption  
-  * semanticvariable  
   * instrumenttype  
-  * detectorstemtype  
-  * unit  
-  * agent  
-  * ins  
-  * da  
-  * dd  
+  * kgr  
+  * organization  
+  * person  
+  * place  
+  * platform  
+  * platforminstance  
+  * possiblevalue  
+  * postaladdress  
   * sdd  
   * sddattribute  
   * sddobject  
-  * possiblevalue  
   * semanticdatadictionary  
-  * dp2  
+  * semanticvariable  
+  * slotelement   
+  * stream  
   * str  
-  * datafile  
-  * dsg  
   * study  
   * studyobjectcollection  
   * studyobject  
   * studyrole  
+  * subcontainer  
+  * unit  
   * virtualcolumn  
-  * platform  
-  * stream  
-  * deployment  
-  * person  
-  * organization  
-  * place  
-  * postaladdress  
-  * kgr  
 
 
 | Type | Method |  
