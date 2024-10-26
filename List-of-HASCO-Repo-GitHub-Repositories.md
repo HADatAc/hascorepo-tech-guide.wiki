@@ -2,9 +2,10 @@
 
 All HASCO/Repo's repositories are owned by the HADatAc.org Community. 
 
-| Repository | URL |
-|------------|-----|
-| hascorepo  | [https://github.com/HADatAc/hascorepo](https://github.com/HADatAc/hascorepo) |. 
-| hascoapi.  | [https://github.com/HADatAc/hascoapi](https://github.com/HADatAc/hascoapi) |   
+| Repository | Part | URL |
+|------------|------|-----|
+| hascorepo  | Full      | [https://github.com/HADatAc/hascorepo](https://github.com/HADatAc/hascorepo) |. 
+| hascoapi   | Back-End  | [https://github.com/HADatAc/hascoapi](https://github.com/HADatAc/hascoapi) |   
+| rep        | Front-End | https://github.com/HADatAc/rep |. 
 
 [Back](Git-and-GitHub)
