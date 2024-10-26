@@ -1,4 +1,4 @@
-# 10. Data Privacy
+# 11. Data Privacy
 
 In HASCO/Repo, a content stored in the repository is either coming from a public source or it has a license describing the conditions for one to have the right to access and use the content. This ownership of a content store in HASCO/Repo is often stated in the content's license, and that is exactly the person or organization that HASCo/Repo considers to be the owner of the content. 
 
