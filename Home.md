@@ -20,5 +20,8 @@ The following sections provide more insight about what is the HASCO/Repo reposit
 
 8. [Testing](Testing)
 
+9. [System Security](System-Security)
+
+10. [Data Privacy](Data-Privacy)
 
 (this website is under development)
