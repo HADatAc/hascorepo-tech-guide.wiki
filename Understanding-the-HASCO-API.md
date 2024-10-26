@@ -5,25 +5,25 @@
 Parameter: 
 * uri - URI of the element affected by the method
 * elementtype - it is one of the following: 
+  * annotation  
+  * annotationstem  
+  * attribute  
+  * codebook    
+  * codebookslot  
+  * containerslot  
+  * detector  
+  * detectorinstance   
+  * detectorstem  
+  * entity  
   * instrument 
   * instrumentinstance  
-  * detectorinstance   
   * platforminstance  
   * subcontainer  
   * slotelement   
-  * detectorstem  
-  * detector  
-  * containerslot  
-  * codebook  
   * responseoption  
-  * codebookslot  
-  * annotationstem  
-  * annotation  
   * semanticvariable  
   * instrumenttype  
   * detectorstemtype  
-  * entity  
-  * attribute  
   * unit  
   * agent  
   * ins  
