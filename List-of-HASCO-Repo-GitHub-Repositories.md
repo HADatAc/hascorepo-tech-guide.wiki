@@ -1,6 +1,6 @@
 # 5.1. List of HASCO/Repo GitHub Repositories
 
-All HASCO/Repo's repositories are owned by the [HADatAc.org Community](https://hadatac.org/). 
+HASCO/Repo's repositories are owned by the [HADatAc.org Community](https://hadatac.org/). 
 
 | Repository | Part | URL |
 |------------|------|-----|
@@ -12,5 +12,6 @@ All HASCO/Repo's repositories are owned by the [HADatAc.org Community](https://h
 | std        | Front-End | [https://github.com/HADatAc/std](https://github.com/HADatAc/std) |.  
 | sem        | Front-End | [https://github.com/HADatAc/sem](https://github.com/HADatAc/sem) |.  
  
+
 
 [Back](Git-and-GitHub)
