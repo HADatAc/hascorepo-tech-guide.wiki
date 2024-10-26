@@ -1,6 +1,6 @@
 # 3. What are HASCO's Key Elements?
 
-The list below is not a complete list of HASCO elements but just the ones that are required to understand how the HASCO vocabulary is used to capture and describe in the virtual world scientific activities often described as studies. For example, the use of _instruments_ is needed to acquire knowledge (including data) from the universe of discourse involving a study (e.g., the part of the world and people involved in a study). However, _instrument_ is just a key element for acquiring knowledge since we may need to also use many other instrument-related elements such as detectors, codebooks and response options.
+The list below is not a complete list of HASCO elements but just the ones that are required to understand how the HASCO vocabulary is used to capture and describe in the virtual world scientific activities often described as studies. For example, the use of _instruments_ is needed to acquire knowledge (including data) from the universe of discourse involving a study (e.g., the part of the world and people involved in a study). However, _instruments_ alone may not be enough to acquire knowledge in a study since we may also need to use many other instrument-related elements such as detectors, codebooks and response options.
 
 3.1. [Ontologies (Namespaces)]()
 
