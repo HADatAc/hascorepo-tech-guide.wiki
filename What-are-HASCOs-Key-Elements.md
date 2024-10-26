@@ -8,7 +8,7 @@ The list below is not a complete list of HASCO elements but just the ones that a
 
 3.2. [Instruments](Instruments)
 
-3.3. [Instrument Instances](Instrument Instances)
+3.3. [Instrument Instances](Instrument-Instances)
 
 3.4. [Platforms](Platforms)
 
