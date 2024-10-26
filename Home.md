@@ -10,4 +10,10 @@ The following sections provide more insight about what is the HASCO/Repo reposit
 
 3. [What are HASCO's Key Elements?](What-are-HASCOs-Key-Elements)
 
+4. [Understanding the API itself of the HASCO/API]()
+
+5. [Understanding the HASCO/API code]()
+
+6. [Understanding the HASCO/GUI code]()
+
 (this website is under development)
