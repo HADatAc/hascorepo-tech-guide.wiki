@@ -1,4 +1,4 @@
-# 5.2. How HASCO/Repo Uses Git
+# 6.2. How HASCO/Repo Uses Git
 
 ### Branches
 
