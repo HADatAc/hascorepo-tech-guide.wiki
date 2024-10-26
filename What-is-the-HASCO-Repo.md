@@ -1,15 +1,15 @@
 # 2. What is the HASCO/Repo?
 
-HASCO/Repo is a semantic content repository based on the Resource Description Framework (RDF) that uses a web application to enable users to access and use its underlying scientific knowledge graph (SKG). The HASCO/Repo’s architecture is composed of a front-end and back-end. 
+HASCO/Repo is a semantic content repository based on the [Resource Description Framework (RDF)](https://www.w3.org/RDF/) that uses a web application to enable users to access and use its underlying scientific knowledge graph (SKG). The HASCO/Repo’s architecture is composed of a front-end and back-end. 
 
-* The HASCO/Repo front-end is the HASCO/GUI, which is a collection of PHP modules in a Drupal Content Management System
-  * rep module is the core module responsible for accessing the HASCO/API
-  * sir module is the module responsible for managing instruments and instrument's elements
-  * dpl module is the module responsible for managing platforms and intrument's deployments
-  * std module is the module responsible for managing studies and study's elements
-  * sem module is the module responsible for managing the semantics of data and metadata 
+* The HASCO/Repo front-end is the **HASCO/GUI**, which is a collection of PHP modules in a Drupal Content Management System
+  * **rep module** is the core module responsible for accessing the HASCO/API
+  * **sir module** is the module responsible for managing instruments and instrument's elements
+  * **dpl module** is the module responsible for managing platforms and intrument's deployments
+  * **std module** is the module responsible for managing studies and study's elements
+  * **sem module** is the module responsible for managing the semantics of data and metadata 
 
-* The HASCO/Repo back-end is the HASCO/API decomposed into three main components  
+* The HASCO/Repo back-end is the **HASCO/API** decomposed into three main components  
   * an graph database responsible for storing the underlying SKG encoded in RDF
   * a Java object model responsible for managing HASCO elements  
   * a Java component responsible for the ingestion of the content of metadata templates and data files into the SKG, and.  
