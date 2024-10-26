@@ -2,8 +2,8 @@
 
 ### RETRIEVAL GENERIC
 
-| Type | Method |
-|------|--------|. 
+| Type | Method |  
+|------|--------|  
 | GET  |   /hascoapi/api/uri/:uri |   
 | GET  |   /hascoapi/api/urigen/:elementtype |  
 | GET  |   /hascoapi/api/usage/:uri |   
