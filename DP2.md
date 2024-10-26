@@ -1,6 +1,6 @@
 # 5.2. DP2
 
-### NOTE
+### COMPATIBILITY NOTE
 
 DP2 metadata template is derived from HADatAc's DPL metadata template 
 
