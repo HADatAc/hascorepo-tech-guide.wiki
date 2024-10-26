@@ -26,93 +26,105 @@
 | GET  |   /hascoapi/api/:elementtype/manageremailbycontainer/total/:containeruri/:manageremail  |                     
 
 ### RETRIEVAL REVERSE
-GET     /hascoapi/api/place/contains/place/:uri/:pageSize/:offset                         org.hascoapi.console.controllers.restapi.PlaceAPI.findContainsPlace(uri: String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/place/contains/place/total/:uri                                     org.hascoapi.console.controllers.restapi.PlaceAPI.findTotalContainsPlace(uri: String)
-GET     /hascoapi/api/place/contains/postaladdress/:placeuri/:pageSize/:offset            org.hascoapi.console.controllers.restapi.PostalAddressAPI.findContainsPostalAddress(placeuri: String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/place/contains/postaladdress/total/:placeuri                        org.hascoapi.console.controllers.restapi.PostalAddressAPI.findTotalContainsPostalAddress(placeuri: String)
-GET     /hascoapi/api/place/contains/element/:placeuri/:elementtype/:pageSize/:offset     org.hascoapi.console.controllers.restapi.PostalAddressAPI.findContainsElement(placeuri: String, elementtype: String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/place/contains/element/total/:placeuri/:elementtype                 org.hascoapi.console.controllers.restapi.PostalAddressAPI.findTotalContainsElement(placeuri: String, elementtype: String)
-GET     /hascoapi/api/organization/suborganizations/:uri/:pageSize/:offset                org.hascoapi.console.controllers.restapi.OrganizationAPI.findSubOrganizations(uri: String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/organization/suborganizations/total/:uri                            org.hascoapi.console.controllers.restapi.OrganizationAPI.findTotalSubOrganizations(uri: String)
-GET     /hascoapi/api/organization/affiliations/:uri/:pageSize/:offset                    org.hascoapi.console.controllers.restapi.OrganizationAPI.findAffiliations(uri: String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/organization/affiliations/total/:uri                                org.hascoapi.console.controllers.restapi.OrganizationAPI.findTotalAffiliations(uri: String)
-GET     /hascoapi/api/study/dataacquisitions/total/:uri                                   org.hascoapi.console.controllers.restapi.StudyAPI.findTotalDAs(uri: String)
-GET     /hascoapi/api/study/studyroles/total/:uri                                         org.hascoapi.console.controllers.restapi.StudyAPI.findTotalRoles(uri: String)
-GET     /hascoapi/api/study/socs/:uri/:pageSize/:offset                                   org.hascoapi.console.controllers.restapi.StudyAPI.findSOCs(uri: String, pageSize : Integer, offset : Integer)
-GET     /hascoapi/api/study/socs/total/:uri                                               org.hascoapi.console.controllers.restapi.StudyAPI.findTotalSOCs(uri: String)
-GET     /hascoapi/api/study/virtualcolumns/:uri                                           org.hascoapi.console.controllers.restapi.StudyAPI.findVCs(uri: String)
-GET     /hascoapi/api/study/virtualcolumns/total/:uri                                     org.hascoapi.console.controllers.restapi.StudyAPI.findTotalVCs(uri: String)
-GET     /hascoapi/api/study/studyobjects/total/:uri                                       org.hascoapi.console.controllers.restapi.StudyAPI.findTotalSOs(uri: String)
+
+| Type | Method |  
+|------|--------|  
+GET     /hascoapi/api/place/contains/place/:uri/:pageSize/:offset 
+GET     /hascoapi/api/place/contains/place/total/:uri                                     
+GET     /hascoapi/api/place/contains/postaladdress/:placeuri/:pageSize/:offset            
+GET     /hascoapi/api/place/contains/postaladdress/total/:placeuri                        
+GET     /hascoapi/api/place/contains/element/:placeuri/:elementtype/:pageSize/:offset     
+GET     /hascoapi/api/place/contains/element/total/:placeuri/:elementtype                 
+GET     /hascoapi/api/organization/suborganizations/:uri/:pageSize/:offset                
+GET     /hascoapi/api/organization/suborganizations/total/:uri                            
+GET     /hascoapi/api/organization/affiliations/:uri/:pageSize/:offset                    
+GET     /hascoapi/api/organization/affiliations/total/:uri                                
+GET     /hascoapi/api/study/dataacquisitions/total/:uri                                   
+GET     /hascoapi/api/study/studyroles/total/:uri                                         
+GET     /hascoapi/api/study/socs/:uri/:pageSize/:offset                                   
+GET     /hascoapi/api/study/socs/total/:uri                                               
+GET     /hascoapi/api/study/virtualcolumns/:uri                                           
+GET     /hascoapi/api/study/virtualcolumns/total/:uri                                     
+GET     /hascoapi/api/study/studyobjects/total/:uri                                       
 
 ### MANAGEMENT GENERIC 
 
-POST    /hascoapi/api/:elementType/create/:json             org.hascoapi.console.controllers.restapi.SIRElementAPI.createElement(elementType: String, json: String)
-GET     /hascoapi/api/:elementType/create/:json             org.hascoapi.console.controllers.restapi.SIRElementAPI.createElement(elementType: String, json: String)
-POST    /hascoapi/api/:elementType/delete/:uri              org.hascoapi.console.controllers.restapi.SIRElementAPI.deleteElement(elementType: String, uri: String)
-GET     /hascoapi/api/:elementType/delete/:uri              org.hascoapi.console.controllers.restapi.SIRElementAPI.deleteElement(elementType: String, uri: String)
+| Type | Method |  
+|------|--------|  
+
+POST    /hascoapi/api/:elementType/create/:json             
+GET     /hascoapi/api/:elementType/create/:json             
+POST    /hascoapi/api/:elementType/delete/:uri              
+GET     /hascoapi/api/:elementType/delete/:uri              
 
 ### RETRIEVAL REPO
 
-GET     /hascoapi/api/repo                                  org.hascoapi.console.controllers.restapi.RepoPage.getRepository()
-GET     /hascoapi/api/repo/label/:label                     org.hascoapi.console.controllers.restapi.RepoPage.updateLabel(label : String)
-GET     /hascoapi/api/repo/title/:title                     org.hascoapi.console.controllers.restapi.RepoPage.updateTitle(title : String)
-GET     /hascoapi/api/repo/description/:description         org.hascoapi.console.controllers.restapi.RepoPage.updateDescription(description : String)
-GET     /hascoapi/api/repo/namespace/default/:abbreviation/:url    org.hascoapi.console.controllers.restapi.RepoPage.updateDefaultNamespace(abbreviation : String, url : String)
-GET     /hascoapi/api/repo/namespace/reset                  org.hascoapi.console.controllers.restapi.RepoPage.resetNamespaces()
-GET     /hascoapi/api/repo/namespace/create/:json           org.hascoapi.console.controllers.restapi.RepoPage.createNamespace(json : String)
-GET     /hascoapi/api/repo/namespace/delete/:abbreviation   org.hascoapi.console.controllers.restapi.RepoPage.deleteSelectedNamespace(abbreviation : String)
-GET     /hascoapi/api/repo/namespace/delete                 org.hascoapi.console.controllers.restapi.RepoPage.deleteNamespace()
-GET     /hascoapi/api/repo/table/informants                 org.hascoapi.console.controllers.restapi.RepoPage.getInformants()
-GET     /hascoapi/api/repo/table/languages                  org.hascoapi.console.controllers.restapi.RepoPage.getLanguages()
-GET     /hascoapi/api/repo/table/generationactivities       org.hascoapi.console.controllers.restapi.RepoPage.getGenerationActivities()
-GET     /hascoapi/api/repo/table/namespaces                 org.hascoapi.console.controllers.restapi.RepoPage.getNamespaces()
-GET     /hascoapi/api/repo/table/instrumentpositions        org.hascoapi.console.controllers.restapi.RepoPage.getInstrumentPositions()
-GET     /hascoapi/api/repo/table/subcontainerpositions      org.hascoapi.console.controllers.restapi.RepoPage.getSubcontainerPositions()
-GET     /hascoapi/api/repo/ont/load                         org.hascoapi.console.controllers.restapi.RepoPage.loadOntologies()
-GET     /hascoapi/api/repo/ont/delete                       org.hascoapi.console.controllers.restapi.RepoPage.deleteOntologies()
+| Type | Method |  
+|------|--------|  
+
+GET     /hascoapi/api/repo        
+GET     /hascoapi/api/repo/label/:label    
+GET     /hascoapi/api/repo/title/:title           
+GET     /hascoapi/api/repo/description/:description   
+GET     /hascoapi/api/repo/namespace/default/:abbreviation/:url    
+GET     /hascoapi/api/repo/namespace/reset     
+GET     /hascoapi/api/repo/namespace/create/:json       
+GET     /hascoapi/api/repo/namespace/delete/:abbreviation   
+GET     /hascoapi/api/repo/namespace/delete            
+GET     /hascoapi/api/repo/table/informants               
+GET     /hascoapi/api/repo/table/languages                 
+GET     /hascoapi/api/repo/table/generationactivities       
+GET     /hascoapi/api/repo/table/namespaces             
+GET     /hascoapi/api/repo/table/instrumentpositions  
+GET     /hascoapi/api/repo/table/subcontainerpositions   
+GET     /hascoapi/api/repo/ont/load                
+GET     /hascoapi/api/repo/ont/delete                   
 
 ### RENDERING/TRANSLATION METHODS
 
-GET     /hascoapi/api/instrument/totext/plain/:uri          org.hascoapi.console.controllers.restapi.InstrumentAPI.toTextPlain(uri: String)
-GET     /hascoapi/api/instrument/totext/html/:uri           org.hascoapi.console.controllers.restapi.InstrumentAPI.toTextHTML(uri: String)
-GET     /hascoapi/api/instrument/totext/pdf/:uri            org.hascoapi.console.controllers.restapi.InstrumentAPI.toTextPDF(uri: String)
-GET     /hascoapi/api/instrument/tordf/:uri                 org.hascoapi.console.controllers.restapi.InstrumentAPI.toRDF(uri: String)
-GET     /hascoapi/api/instrument/tofhir/:uri                org.hascoapi.console.controllers.restapi.InstrumentAPI.toFHIR(uri: String)
+| Type | Method |  
+|------|--------|  
+
+GET     /hascoapi/api/instrument/totext/plain/:uri        
+GET     /hascoapi/api/instrument/totext/html/:uri        
+GET     /hascoapi/api/instrument/totext/pdf/:uri          
+GET     /hascoapi/api/instrument/tordf/:uri       
+GET     /hascoapi/api/instrument/tofhir/:uri              
 
 ### CONCEPT-SPECIFIC METHODS
 
-POST    /hascoapi/api/slots/container/create/:containerUri/:totSlots  org.hascoapi.console.controllers.restapi.ContainerSlotAPI.createContainerSlots(containerUri: String, totSlots : String)
-GET     /hascoapi/api/slots/container/create/:containerUri/:totSlots  org.hascoapi.console.controllers.restapi.ContainerSlotAPI.createContainerSlots(containerUri: String, totSlots : String)
-POST    /hascoapi/api/subcontainer/update/:json                       org.hascoapi.console.controllers.restapi.SubcontainerAPI.updateSubcontainer(json: String)
-POST    /hascoapi/api/slots/codebook/create/:codebookUri/:totSlots    org.hascoapi.console.controllers.restapi.CodebookSlotAPI.createCodebookSlots(codebookUri: String, totSlots : String)
-POST    /hascoapi/api/slots/codebook/delete/:codebookUri              org.hascoapi.console.controllers.restapi.CodebookSlotAPI.deleteCodebookSlots(codebookUri: String)
+| Type | Method |  
+|------|--------|  
 
-GET     /hascoapi/api/slots/container/attach/:elementUri/:containerSlotUri          org.hascoapi.console.controllers.restapi.ContainerAPI.attach(elementUri: String, containerSlotUri : String)
-GET     /hascoapi/api/slots/container/detach/:containerSlotUri                      org.hascoapi.console.controllers.restapi.ContainerAPI.detach(containerSlotUri : String)
-GET     /hascoapi/api/slots/codebook/attach/:responseOptionUri/:codebookSlotUri     org.hascoapi.console.controllers.restapi.CodebookAPI.attach(responseOptionUri: String, codebookSlotUri : String)
-GET     /hascoapi/api/slots/codebook/detach/:codebookSlotUri                        org.hascoapi.console.controllers.restapi.CodebookAPI.detach(codebookSlotUri : String)
-        
-GET     /hascoapi/api/slotelements/bycontainer/:containerUri                        org.hascoapi.console.controllers.restapi.ContainerAPI.getSlotElements(containerUri: String)
-GET     /hascoapi/api/annotationsbycontainerposition/:containerUri/:positionUri     org.hascoapi.console.controllers.restapi.AnnotationAPI.getAnnotationByContainerAndPosition(containerUri: String, positionUri: String)
-GET     /hascoapi/api/slots/bycodebook/:codebookUri                                 org.hascoapi.console.controllers.restapi.CodebookSlotAPI.getCodebookSlotsByCodebook(codebookUri: String)
-
-GET     /hascoapi/api/studyobjectcollection/bystudy/:studyUri         org.hascoapi.console.controllers.restapi.StudyObjectCollectionAPI.getSOCsByStudy(studyUri: String)
-GET     /hascoapi/api/virtualcolumn/bystudy/:studyUri                 org.hascoapi.console.controllers.restapi.VirtualColumnAPI.getVCsByStudy(studyUri: String)
-GET     /hascoapi/api/studyobject/bysoc/:socUri/:pageSize/:offset     org.hascoapi.console.controllers.restapi.StudyObjectAPI.getStudyObjectsBySOCWithPage(socUri: String, pageSize: Integer, offset: Integer)
-GET     /hascoapi/api/studyobject/bysoc/total/:socUri                 org.hascoapi.console.controllers.restapi.StudyObjectAPI.getTotalStudyObjectsBySOC(socUri: String)
-
-GET     /hascoapi/api/deployment/:state/:email/:pageSize/:offset      org.hascoapi.console.controllers.restapi.DeploymentAPI.findCanUpdateWithPages(state: String, email: String, pageSize: Integer, offset: Integer)
-GET     /hascoapi/api/deployment/total/:state/:email                  org.hascoapi.console.controllers.restapi.DeploymentAPI.findTotalCanUpdateWithPages(state: String, email: String)
-GET     /hascoapi/api/deploymentbyplatforminstance/:platforminstanceUri/:pageSize/:offset  org.hascoapi.console.controllers.restapi.DeploymentAPI.findDeploymentsByPlatformInstanceWithPage(platforminstanceUri: String, pageSize: Integer, offset: Integer)
-GET     /hascoapi/api/deploymentbyplatforminstance/total/:platforminstanceUri              org.hascoapi.console.controllers.restapi.DeploymentAPI.findTotalDeploymentsByPlatformInstance(platforminstanceUri: String)
-
-GET     /hascoapi/api/stream/:state/:email/:deploymentUri/:pageSize/:offset       org.hascoapi.console.controllers.restapi.StreamAPI.findCanUpdateByDeploymentWithPages(state: String, email: String, deploymentUri: String, pageSize: Integer, offset: Integer)
-GET     /hascoapi/api/stream/total/:state/:email/:deploymentUri                   org.hascoapi.console.controllers.restapi.StreamAPI.findTotalCanUpdateByDeploymentWithPages(state: String, email: String, deploymentUri: String)
-
-GET     /hascoapi/api/platforminstance/byplatform/:platformUri/:pageSize/:offset  org.hascoapi.console.controllers.restapi.VSTOIInstanceAPI.findPlatformInstancesByPlatformWithPage(platformUri: String, pageSize: Integer, offset: Integer)
-GET     /hascoapi/api/platforminstance/byplatform/total/:platformUri              org.hascoapi.console.controllers.restapi.VSTOIInstanceAPI.findTotalPlatformInstancesByPlatform(platformUri: String)
+POST    /hascoapi/api/slots/container/create/:containerUri/:totSlots  
+GET     /hascoapi/api/slots/container/create/:containerUri/:totSlots  
+POST    /hascoapi/api/subcontainer/update/:json                       
+POST    /hascoapi/api/slots/codebook/create/:codebookUri/:totSlots    
+POST    /hascoapi/api/slots/codebook/delete/:codebookUri              
+GET     /hascoapi/api/slots/container/attach/:elementUri/:containerSlotUri          
+GET     /hascoapi/api/slots/container/detach/:containerSlotUri                      
+GET     /hascoapi/api/slots/codebook/attach/:responseOptionUri/:codebookSlotUri     
+GET     /hascoapi/api/slots/codebook/detach/:codebookSlotUri                                
+GET     /hascoapi/api/slotelements/bycontainer/:containerUri                        
+GET     /hascoapi/api/annotationsbycontainerposition/:containerUri/:positionUri     
+GET     /hascoapi/api/slots/bycodebook/:codebookUri                                 
+GET     /hascoapi/api/studyobjectcollection/bystudy/:studyUri         
+GET     /hascoapi/api/virtualcolumn/bystudy/:studyUri                 
+GET     /hascoapi/api/studyobject/bysoc/:socUri/:pageSize/:offset     
+GET     /hascoapi/api/studyobject/bysoc/total/:socUri                 
+GET     /hascoapi/api/deployment/:state/:email/:pageSize/:offset      
+GET     /hascoapi/api/deployment/total/:state/:email                  
+GET     /hascoapi/api/deploymentbyplatforminstance/:platforminstanceUri/:pageSize/:offset  
+GET     /hascoapi/api/deploymentbyplatforminstance/total/:platforminstanceUri              
+GET     /hascoapi/api/stream/:state/:email/:deploymentUri/:pageSize/:offset       
+GET     /hascoapi/api/stream/total/:state/:email/:deploymentUri                   
+GET     /hascoapi/api/platforminstance/byplatform/:platformUri/:pageSize/:offset  
+GET     /hascoapi/api/platforminstance/byplatform/total/:platformUri              
 
 ### INGESTION METHODS
+
+| Type | Method |  
+|------|--------|  
 
 POST    /hascoapi/api/ingest/:elementType/:elementUri    org.hascoapi.console.controllers.restapi.IngestionAPI.ingest(elementType: String, elementUri: String, request: play.mvc.Http.Request)
 GET     /hascoapi/api/uningest/:dataFileUri              org.hascoapi.console.controllers.restapi.IngestionAPI.uningestDataFile(dataFileUri: String)
@@ -121,38 +133,41 @@ GET     /hascoapi/api/ingestion/:dataFileUri/log         org.hascoapi.console.co
 
 ### TESTING METHODS
 
-GET     /hascoapi/test/instrument/create                    org.hascoapi.console.controllers.restapi.InstrumentAPI.createInstrumentForTesting()
-GET     /hascoapi/test/instrument/delete                    org.hascoapi.console.controllers.restapi.InstrumentAPI.deleteInstrumentForTesting()
-GET     /hascoapi/test/subcontainer/create                  org.hascoapi.console.controllers.restapi.SubcontainerAPI.createSubcontainerForTesting()
-GET     /hascoapi/test/subcontainer/delete                  org.hascoapi.console.controllers.restapi.SubcontainerAPI.deleteSubcontainerForTesting()
-GET     /hascoapi/test/detectorstem/create                  org.hascoapi.console.controllers.restapi.DetectorStemAPI.createDetectorStemsForTesting()
-GET     /hascoapi/test/detectorstem/delete                  org.hascoapi.console.controllers.restapi.DetectorStemAPI.deleteDetectorStemsForTesting()
-GET     /hascoapi/test/detector/create                      org.hascoapi.console.controllers.restapi.DetectorAPI.createDetectorsForTesting()
-GET     /hascoapi/test/detector/delete                      org.hascoapi.console.controllers.restapi.DetectorAPI.deleteDetectorsForTesting()
-GET     /hascoapi/test/detector/attach                      org.hascoapi.console.controllers.restapi.ContainerAPI.attachForTesting()
-GET     /hascoapi/test/detector/detach                      org.hascoapi.console.controllers.restapi.ContainerAPI.detachForTesting()
-GET     /hascoapi/test/containerslot/create                 org.hascoapi.console.controllers.restapi.ContainerSlotAPI.createContainerSlotsForTesting()
-GET     /hascoapi/test/containerslot/delete                 org.hascoapi.console.controllers.restapi.ContainerSlotAPI.deleteContainerSlotsForTesting()
-GET     /hascoapi/test/codebook/create                      org.hascoapi.console.controllers.restapi.CodebookAPI.createCodebookForTesting()
-GET     /hascoapi/test/codebook/delete                      org.hascoapi.console.controllers.restapi.CodebookAPI.deleteCodebookForTesting()
-GET     /hascoapi/test/responseoption/create                org.hascoapi.console.controllers.restapi.ResponseOptionAPI.createResponseOptionsForTesting()
-GET     /hascoapi/test/responseoption/delete                org.hascoapi.console.controllers.restapi.ResponseOptionAPI.deleteResponseOptionsForTesting()
-GET     /hascoapi/test/responseoption/attach                org.hascoapi.console.controllers.restapi.CodebookAPI.attachForTesting()
-GET     /hascoapi/test/responseoption/detach                org.hascoapi.console.controllers.restapi.CodebookAPI.detachForTesting()
-GET     /hascoapi/test/codebookslot/create                  org.hascoapi.console.controllers.restapi.CodebookSlotAPI.createCodebookSlotsForTesting()
-GET     /hascoapi/test/codebookslot/delete                  org.hascoapi.console.controllers.restapi.CodebookSlotAPI.deleteCodebookSlotsForTesting()
-GET     /hascoapi/test/annotationstem/create                org.hascoapi.console.controllers.restapi.AnnotationStemAPI.createAnnotationStemsForTesting()
-GET     /hascoapi/test/annotationstem/delete                org.hascoapi.console.controllers.restapi.AnnotationStemAPI.deleteAnnotationStemsForTesting()
-GET     /hascoapi/test/annotation/create                    org.hascoapi.console.controllers.restapi.AnnotationAPI.createAnnotationsForTesting()
-GET     /hascoapi/test/annotation/delete                    org.hascoapi.console.controllers.restapi.AnnotationAPI.deleteAnnotationsForTesting()
-GET     /hascoapi/test/semanticvariable/create              org.hascoapi.console.controllers.restapi.SemanticVariableAPI.createSemanticVariablesForTesting()
-GET     /hascoapi/test/semanticvariable/delete              org.hascoapi.console.controllers.restapi.SemanticVariableAPI.deleteSemanticVariablesForTesting()
-GET     /hascoapi/test/entity/create                        org.hascoapi.console.controllers.restapi.EntityAPI.createEntityForTesting()
-GET     /hascoapi/test/entity/delete                        org.hascoapi.console.controllers.restapi.EntityAPI.deleteEntityForTesting()
-GET     /hascoapi/test/attribute/create                     org.hascoapi.console.controllers.restapi.AttributeAPI.createAttributesForTesting()
-GET     /hascoapi/test/attribute/delete                     org.hascoapi.console.controllers.restapi.AttributeAPI.deleteAttributesForTesting()
-GET     /hascoapi/test/unit/create                          org.hascoapi.console.controllers.restapi.UnitAPI.createUnitForTesting()
-GET     /hascoapi/test/unit/delete                          org.hascoapi.console.controllers.restapi.UnitAPI.deleteUnitForTesting()
+| Type | Method |  
+|------|--------|  
+
+GET     /hascoapi/test/instrument/create                    
+GET     /hascoapi/test/instrument/delete                    
+GET     /hascoapi/test/subcontainer/create                  
+GET     /hascoapi/test/subcontainer/delete                  
+GET     /hascoapi/test/detectorstem/create                  
+GET     /hascoapi/test/detectorstem/delete                  
+GET     /hascoapi/test/detector/create                      
+GET     /hascoapi/test/detector/delete                      
+GET     /hascoapi/test/detector/attach                      
+GET     /hascoapi/test/detector/detach                      
+GET     /hascoapi/test/containerslot/create                 
+GET     /hascoapi/test/containerslot/delete                 
+GET     /hascoapi/test/codebook/create     
+GET     /hascoapi/test/codebook/delete   
+GET     /hascoapi/test/responseoption/create                
+GET     /hascoapi/test/responseoption/delete                
+GET     /hascoapi/test/responseoption/attach             
+GET     /hascoapi/test/responseoption/detach  
+GET     /hascoapi/test/codebookslot/create                  
+GET     /hascoapi/test/codebookslot/delete                  
+GET     /hascoapi/test/annotationstem/create                
+GET     /hascoapi/test/annotationstem/delete                
+GET     /hascoapi/test/annotation/create                    
+GET     /hascoapi/test/annotation/delete                    
+GET     /hascoapi/test/semanticvariable/create              
+GET     /hascoapi/test/semanticvariable/delete              
+GET     /hascoapi/test/entity/create  
+GET     /hascoapi/test/entity/delete  
+GET     /hascoapi/test/attribute/create                     
+GET     /hascoapi/test/attribute/delete                     
+GET     /hascoapi/test/unit/create                  
+GET     /hascoapi/test/unit/delete                    
 
 ### DOCUMENTATION METHODS
 
