@@ -10,7 +10,7 @@ The following sections provide more insight about what is the HASCO/Repo reposit
 
 3. [What are HASCO's Key Elements?](What-are-HASCOs-Key-Elements)
 
-4. [Git and GitHub](Git and GitHub)
+4. [Git and GitHub](Git-and-GitHub)
 
 5. [Docker](Docker)
 
