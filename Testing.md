@@ -1,5 +1,5 @@
-# Testing 
+# 7. Testing 
 
-[Testing the HASCO/API](Testing-the-HASCO-API)
+7.1. [Testing the HASCO/API](Testing-the-HASCO-API)
 
-[Testing the HASCO/GUI](Testing-the-HASCO-GUI)
+7.2. [Testing the HASCO/GUI](Testing-the-HASCO-GUI)
