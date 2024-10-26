@@ -2,8 +2,7 @@
 
 HASCO/Repo is a semantic content repository based on the Resource Description Framework (RDF) that uses a web application to enable users to access and use its underlying scientific knowledge graph (SKG). The HASCO/Repo’s architecture is composed of a front-end and back-end. 
 
-The HASCO/Repo front-end (also called hascogui) is composed of six web components. 
-
+* The HASCO/Repo front-end (also called hascogui) is composed of six web components. 
 * The back-end is decomposed into  
   * core components responsible for storing the underlying SKG,  
   * a content ingestion component responsible for annotating and moving content from data sources into the SKG, and.  
