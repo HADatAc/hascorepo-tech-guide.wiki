@@ -6,6 +6,6 @@ If this is your first time using HASCO/Repo, we recommend the reading of the fol
 
 2. [What is the HASCO/Repo?](What-is-the-HASCO-Repo)
 
-3. [What are HASCO's Key Elements?](What are HASCOs-Key-Elements)
+3. [What are HASCO's Key Elements?](What-are-HASCOs-Key-Elements)
 
 (this website is under development)
