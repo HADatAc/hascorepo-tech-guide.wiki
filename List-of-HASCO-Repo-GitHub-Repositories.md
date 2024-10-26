@@ -10,7 +10,7 @@ All HASCO/Repo's repositories are owned by the HADatAc.org Community.
 | sir        | Front-End | [https://github.com/HADatAc/sir](https://github.com/HADatAc/sir) |.  
 | dpl        | Front-End | [https://github.com/HADatAc/dpl](https://github.com/HADatAc/dpl) |.  
 | std        | Front-End | [https://github.com/HADatAc/std](https://github.com/HADatAc/std) |.  
-| sem.       | Front-End | [https://github.com/HADatAc/sem](https://github.com/HADatAc/sem) |.  
+| sem        | Front-End | [https://github.com/HADatAc/sem](https://github.com/HADatAc/sem) |.  
  
 
 [Back](Git-and-GitHub)
