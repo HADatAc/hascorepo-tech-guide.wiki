@@ -1,4 +1,4 @@
-# HASCO/Repo Technical Guide 
+<img src="https://github.com/HADatAc/hascorepo-tech-guide/blob/main/images/HASCO:Repo-Getting-Started-Guide.png?raw=true" alt="hasco/repo getting started logo">
 
 If this is your first time using HASCO/Repo, we recommend the reading of the following document: [HASCO/Repo Getting Started Guide](https://github.com/HADatAc/hascorepo/wiki).
 
