@@ -1,6 +1,6 @@
 # 4. Understanding the HASCO/API
 
-### Parameter
+### PAREMETERS
 
 * uri - URI of the element affected by the method
 * <typeSpecificUri> - 
