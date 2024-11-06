@@ -1,3 +1,3 @@
-# 5.5. SDD
+# 6.5. SDD
 
 [Back](Writing-Metadata-Templates)
