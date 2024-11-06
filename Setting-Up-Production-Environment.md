@@ -1,6 +1,6 @@
 # 5. Setting Up Production Environment
 
-The [Production Installation](https://github.com/HADatAc/hascorepo/wiki/Production-Installation) instructions will generate a basic HASCO/Repo  instance that is ready for use of a single administrative user. The following actions below will allow the instance to be customized and used by a community of users. 
+The [Production Installation](https://github.com/HADatAc/hascorepo/wiki/Production-Installation) instructions available at the [HASCO/Repo's Getting Started Guide]() will generate a basic HASCO/Repo  instance that is ready for use of a single administrative user. The following actions below will allow the instance to be customized and used by a community of users. 
 
 5.1. [Setting Up Repo Name and Logo](Setting-Up-Repo-Name-and-Logo)  
 
