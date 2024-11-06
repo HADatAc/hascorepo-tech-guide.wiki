@@ -1,4 +1,4 @@
-# 6.2. How HASCO/Repo Uses Git
+# 7.2. How HASCO/Repo Uses Git
 
 Our version control policy follows a structured flow that guarantees organization and stability in software development. For reference, our approach shares similarities with the Git Flow, which is widely used to organize projects with multiple releases and hotfixes.
 
