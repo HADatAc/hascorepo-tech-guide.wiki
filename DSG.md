@@ -1,4 +1,4 @@
-# 5.3. DSG
+# 6.3. DSG
 
 ### COMPATIBILITY NOTE
 
