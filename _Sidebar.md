@@ -21,6 +21,7 @@
    5.1. [Setting Up Repo Name and Logo](Setting-Up-Repo-Name-and-Logo)  
    5.2. [Updating Admin User Password](Updating-Admin-User-Password)  
    5.3. [Updating JWT Password](Updating-JWT-Password)  
+   5.4. [User Registration](User-Registration)  
 6. [Writing Metadata Templates](Writing-Metadata-Templates)  
    6.1. [INS](INS)  
    6.2. [DP2](DP2)  
