@@ -1,3 +1,3 @@
-# 9.2. Testing the HASCO/GUI
+# 10.2. Testing the HASCO/GUI
 
 [Back](Testing)
