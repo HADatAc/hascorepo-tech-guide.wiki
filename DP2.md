@@ -1,4 +1,4 @@
-# 5.2. DP2
+# 6.2. DP2
 
 ### COMPATIBILITY NOTE
 
