@@ -1,3 +1,3 @@
-# 5.4. STR 
+# 6.4. STR 
 
 [Back](Writing-Metadata-Templates)
