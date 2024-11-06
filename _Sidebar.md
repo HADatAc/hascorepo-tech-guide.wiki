@@ -17,7 +17,7 @@
    3.12. [Semantic Data Dictionaries](Semantic-Data-Dictionaries)  
    3.13. [Data Streams](Data-Streams)  
 4. [Understanding the HASCO/API](Understanding-the-HASCO-API)
-5. [Setting Up Production Environment](Setting-Up-Production-Environment) 
+5. [Setting Up Production Environment](Setting-Up-Production-Environment)   
    5.1. [Setting Up Repo Name and Logo](Setting-Up-Repo-Name-and-Logo)  
    5.2. [Updating Admin User Password](Updating-Admin-User-Password)  
    5.3. [Updating JWT Password](Updating-JWT-Password)  
