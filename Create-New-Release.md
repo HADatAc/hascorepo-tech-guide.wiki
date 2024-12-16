@@ -8,6 +8,8 @@ Step 2: Merge all DEVELOPMENT_V0.8 into Main
 
 Step 3: Create new branch DEVELOPMENT_V0.9 from Main
 
-Step 4: Rename DEVELOPMENT_V0.8 to RELEASE_V0.8
+Step 4: Change "minimum-stability": "stable" to "minimum-stability": "dev" in /composer.json file.
+
+Step 5: Rename DEVELOPMENT_V0.8 to RELEASE_V0.8
 
 [Back](Git-and-GitHub)
