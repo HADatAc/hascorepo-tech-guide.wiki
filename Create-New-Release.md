@@ -1,6 +1,8 @@
 # 7.3. Create New Release
 
-Lets assume we are in DEVELOPMENT_V0.8 going to DEVELOPMENT_V0.9
+Lets assume we are in DEVELOPMENT_V0.8 going to DEVELOPMENT_V0.9. This means that we need to follow the procedures below for the repositories listed in [7.1](List-of-HASCO-Repo-GitHub-Repositories)
+
+
 
 ## Step 1
 
