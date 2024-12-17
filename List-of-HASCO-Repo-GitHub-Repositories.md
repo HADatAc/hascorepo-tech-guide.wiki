@@ -11,6 +11,7 @@ HASCO/Repo's repositories are owned by the [HADatAc.org Community](https://hadat
 | dpl        | Front-End | [https://github.com/HADatAc/dpl](https://github.com/HADatAc/dpl) |.  
 | std        | Front-End | [https://github.com/HADatAc/std](https://github.com/HADatAc/std) |.  
 | sem        | Front-End | [https://github.com/HADatAc/sem](https://github.com/HADatAc/sem) |.  
+| hasco_barrio | Theme.  | [https://github.com/HADatAc/hasco_barrio](https://github.com/HADatAc/hasco_barrio) |   
  
 
 
