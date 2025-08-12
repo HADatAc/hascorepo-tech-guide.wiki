@@ -64,5 +64,3 @@ Description: Longitudinal study assessing the impact of physical activity on car
 4. Use study metadata to query, visualize, and report research results
 
 ---
-
-If you want, I can now prepare **3.8: Datasets** so the wiki flows from *Study → Dataset* in the HADatAc data model. That’s where we describe the actual outputs from deployments.
