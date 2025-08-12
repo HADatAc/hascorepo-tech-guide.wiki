@@ -1,3 +1,3 @@
-# 10.1. Testing the HASCO/API
+# 10.2. Testing the HASCO/API
 
 [Back](Testing)
