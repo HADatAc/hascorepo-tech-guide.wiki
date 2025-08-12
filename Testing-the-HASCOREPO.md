@@ -58,6 +58,6 @@ You can also run directly from an IDE such as IntelliJ IDEA or Eclipse.
 
 ## **Next**
 
-See [[10.1.1. Available Tests](https://chatgpt.com/c/10.1.1.-Available-Tests)](10.1.1.-Available-Tests) for a detailed list of all tests and their descriptions.
+See [10.1.1. Available Tests](Available-Tests) for a detailed list of all tests and their descriptions.
 
 ```
