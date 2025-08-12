@@ -2,7 +2,7 @@
 
 10.1. [Testing the HASCOREPO](Testing-the-HASCOREPO)
 
-      10.1.1 [Available Tests](Available-Tests)
+   10.1.1 [Available Tests](Available-Tests)
 
 
 10.2. [Testing the HASCO/API](Testing-the-HASCO-API)
