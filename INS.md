@@ -156,5 +156,146 @@ Columns:
 
 Slot URIs follow pattern:
 
+```
+ahead:INS<hash>/CTS/0001
+ahead:INS<hash>/CTS/0002
+```
+
+---
+
+## 4.5 ComponentStems
+Templates for reusable components.
+
+Columns:
+- `hasURI` (e.g., `ahead:DSM<hash>`)
+- `rdf:type = vstoi:ComponentStem`
+- `rdfs:label`
+- `vstoi:hasContent`
+- `vstoi:hasLanguage`
+- `vstoi:hasVersion`
+- `rdfs:comment`
+
+Usually map 1:1 to sensor categories.
+
+---
+
+## 4.6 Components
+Concrete instances of component stems.
+
+Columns:
+- `hasURI` (`ahead:DTC<hash>`)
+- `rdf:type`
+- `rdfs:label`
+- `vstoi:hasComponentStem`
+- `vstoi:hasCodebook` (optional)
+- `vstoi:isAttributeOf` (rare)
+
+Components attach to instruments via **SlotElements**.
+
+---
+
+## 4.7 CodeBooks
+Empty in your file. Optional.
+
+Columns:
+- `hasURI`
+- `rdfs:label`
+- `vstoi:hasContent`
+- etc.
+
+You conceptually support a **generic continuous-value codebook** even if not represented.
+
+---
+
+## 4.8 CodeBookSlots
+Define entries in a codebook. Empty in your file.
+
+Columns:
+- `hasURI`
+- `vstoi:belongsTo`
+- `vstoi:hasResponseOption`
+- `vstoi:hasPriority`
+
+---
+
+## 4.9 ResponseOptions
+Empty in your file.
+
+Columns:
+- `hasURI`
+- `rdfs:label`
+- `vstoi:hasContent`
+
+---
+
+## 4.10 Annotations  
+## 4.11 AnnotationStems
+Empty, but available for metadata and documentation.
+
+---
+
+# 5. URI and Identity Rules
+
+## 5.1 Required rules
+- URIs are **globally unique**  
+- URIs use prefixes defined in Namespaces  
+- Last segment:  
+  - begins with type prefix (INS, DTC, DSM, etc.)  
+  - followed by numeric hash  
+  - never uses underscores  
+
+### Slot URIs:
+```
+ahead:INS<hash>/CTS/0001
+ahead:INS<hash>/CTS/0002
+```
+
+### Slot chains:
+- Instrument uses `vstoi:hasFirst`
+- Slots use `vstoi:hasNext` and `vstoi:hasPrevious`
+
+---
+
+# 6. Component Modeling Rules
+
+## 6.1 Every sensor = one ComponentStem  
+Examples:  
+- Material Weight Sensor  
+- Airflow Sensor  
+
+## 6.2 Each ComponentStem → exactly one Component
+
+## 6.3 Components connect via SlotElements  
+Not directly to the instrument.
+
+## 6.4 Generic continuous-value codebook exists  
+Optional to explicitly include it.
+
+---
+
+# 7. Example: Esco INS
+Your Esco INS consists of:
+- **1 Instrument**  
+- **6 ComponentStems**  
+- **6 Components**  
+- **6 SlotElements**  
+- No CodeBooks / ResponseOptions / Annotations  
+
+URIs are valid and internally consistent.  
+SlotElement chain is correctly linked.
+
+---
+
+# 8. Using This Specification Going Forward
+You can now generate INS files that:
+- Follow URI naming conventions  
+- Maintain referential integrity  
+- Build instruments via stems → components → slots  
+- Optionally activate codebooks  
+- Add metadata and annotations  
+- Contain multiple instruments  
+- Validate or compare INS structures  
+- Convert informal instrument descriptions into INS format
+
 
 [Back](Writing-Metadata-Templates)
