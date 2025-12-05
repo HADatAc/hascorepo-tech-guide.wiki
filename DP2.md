@@ -1,6 +1,5 @@
 # 6.2. DP2
 
-### COMPATIBILITY NOTE
 
 **1. What is a DP2 (Deployment Plan)**
 
